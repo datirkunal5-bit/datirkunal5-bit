@@ -1,77 +1,126 @@
-<h1 align="center">Hi 👋, I'm Kunal Datir</h1>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Datir+Kunal;Java+Developer;Web+Development+Enthusiast;DSA+Focused;Future+Software+Engineer" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=200&section=header&text=Kunal%20Datir&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=60&descSize=18" width="100%" alt="header" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Building+full-stack+apps+with+MongoDB%2C+Express%2C+React+%26+Node;Integrating+AI+into+real-world+products;Solving+problems+with+Java+%26+DSA;Open+to+MERN+internship+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=datirkunal5-bit&label=Profile%20views&color=0e75b6&style=flat)
+![Followers](https://img.shields.io/github/followers/datirkunal5-bit?style=flat&logo=github&color=2563eb)
+![Repos](https://img.shields.io/badge/Public%20Repos-16-06b6d4?style=flat&logo=github)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Internships-22c55e?style=flat)
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm a **Computer Engineering student** at **Amrutvahini College of Engineering, Sangamner**, and I love turning ideas into working web products.
+
+- 🔭 Building full-stack apps with the **MERN stack**, with a focus on clean APIs and responsive UIs
+- 🤖 Exploring how **AI (Google Gemini)** can make everyday tools smarter
+- 🧠 Sharpening my problem-solving with **Java & Data Structures and Algorithms**
+- 🌱 Currently learning: **system design basics, authentication & deployment**
+- 🤝 Looking for: **MERN / Full-Stack internship** where I can ship real features and learn from a team
+- 🎮 Outside code: gaming and keeping up with new tech trends
+
+> 💬 *"Code. Learn. Build. Repeat."*
+
+---
+
+## 🛠️ Tech Stack
+
+### ⚡ Core (MERN)
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=8" alt="MERN" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=datirkunal5-bit&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+### 🌐 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind&perline=8" alt="Frontend" />
+</p>
+
+### 🧩 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,js&perline=8" alt="Languages" />
+</p>
+
+### 🗄️ Databases & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,figma,vscode&perline=8" alt="Tools" />
 </p>
 
 ---
 
-## 💫 About Me
+## 🚀 Featured Projects
 
-👋 Hi, I'm **@Datirkunal**
-👀 Interested in **Coding | Web Development | DSA**
-🌱 Currently pursuing **Computer Engineering** with a strong focus on coding
-💞️ Looking to collaborate on innovative **Web Development** projects that create real-world impact
-📫 Reach me at: **datirkunal5@gmail.com**
-⚡ Fun fact: Besides coding, I enjoy Gaming 🎮 and exploring new tech trends!
+| Project | What it does | Tech | Links |
+|---|---|---|---|
+| 🤖 **[AI Resume Analyzer](https://github.com/datirkunal5-bit/ai-resume-analyzer)** | Scores a resume, gives an ATS score, highlights strengths and missing skills, and suggests improvements for a target job role | React, Node.js, Google Gemini | [Code](https://github.com/datirkunal5-bit/ai-resume-analyzer) · [Live Demo](#) |
+| ✈️ **[Wanderlust](https://github.com/datirkunal5-bit/Wanderlust)** | Travel destination listing app where users can browse and manage listings | Node.js, Express, MongoDB, EJS | [Code](https://github.com/datirkunal5-bit/Wanderlust) · [Live Demo](#) |
+| ✅ **[Task Manager](https://github.com/datirkunal5-bit/Task-Manager)** | Task management app to organize and track daily work | JavaScript | [Code](https://github.com/datirkunal5-bit/Task-Manager) · [Live Demo](#) |
+| 🧭 **[Tourism Recommender](https://github.com/datirkunal5-bit/Hybrid-Recommendation-System-for-tourism)** | Hybrid recommendation system for tourists using big data and AI | Python / ML | [Code](https://github.com/datirkunal5-bit/Hybrid-Recommendation-System-for-tourism) |
 
----
+<details>
+<summary><b>🔎 Project highlights (click to expand)</b></summary>
 
-## 🌐 Socials
+<br/>
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kunal_datir_01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kunal-datir-735274374/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/DatirKunal23855)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@KunalDatir829)
+**🤖 AI Resume Analyzer**
+- Takes a resume plus a target role and returns a structured analysis
+- Gives instant Resume Score and ATS Score
+- Lists strengths, missing skills and actionable suggestions powered by Gemini
 
----
+**✈️ Wanderlust**
+- Full CRUD for travel listings
+- Server-rendered views with EJS, MongoDB for persistence
+- Built to practice routing, MVC structure and database modelling
 
-## 💻 Tech Stack
-
-**Languages**
-![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-**Web**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
-
-**Databases**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white)
-
-**Tools & Design**
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white)
+</details>
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=datirkunal5-bit&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=datirkunal5-bit&layout=compact&theme=tokyonight" alt="Top Languages" width="49%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=datirkunal5-bit&theme=tokyonight" alt="GitHub Streak" />
-  </a>
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=datirkunal5-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=datirkunal5-bit&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=datirkunal5-bit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
 
 ---
 
-<p align="center">
-  <i>"Code. Learn. Build. Repeat."</i> 🚀
-</p>
+## 🎯 Currently Working On
+
+- [ ] Deploying my projects with live demo links
+- [ ] Adding authentication (JWT) and protected routes to my MERN apps
+- [ ] Building a DSA practice repo organized by topic
+- [ ] Writing a complete MERN project with REST API, React frontend and MongoDB Atlas
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-datirkunal5%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:datirkunal5@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kunal%20Datir-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunal-datir-735274374/)
+[![X](https://img.shields.io/badge/X-@DatirKunal23855-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/DatirKunal23855)
+[![Instagram](https://img.shields.io/badge/Instagram-kunal__datir__01-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kunal_datir_01)
+[![YouTube](https://img.shields.io/badge/YouTube-Kunal%20Datir-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@KunalDatir829)
+
+<br/>
+
+⭐ *If you like my work, drop a star on a repo. It means a lot!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=120&section=footer" width="100%" alt="footer" />
+
+</div>
