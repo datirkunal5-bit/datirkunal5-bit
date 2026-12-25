@@ -13,7 +13,7 @@
 ![Followers](https://img.shields.io/github/followers/datirkunal5-bit?style=flat&logo=github&color=2563eb)
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Internships-22c55e?style=flat)
 
-[**Projects**](#-featured-projects) · [**Tech Stack**](#%EF%B8%8F-tech-stack) · [**Contact**](#-lets-connect)
+<a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-2563eb?style=for-the-badge" alt="Projects" /></a> <a href="#%EF%B8%8F-tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-0891b2?style=for-the-badge" alt="Tech Stack" /></a> <a href="#-github-stats"><img src="https://img.shields.io/badge/Stats-7c3aed?style=for-the-badge" alt="Stats" /></a> <a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-16a34a?style=for-the-badge" alt="Contact" /></a>
 
 </div>
 
@@ -36,12 +36,52 @@ I'm a **Computer Engineering student** at **Amrutvahini College of Engineering, 
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Tech |
-|---|---|---|
-| 🤖 **[AI Resume Analyzer](https://github.com/datirkunal5-bit/ai-resume-analyzer)** | Gives resume and ATS scores, strengths, missing skills and suggestions for a target role | React, Node.js, Google Gemini |
-| ✈️ **[Wanderlust](https://github.com/datirkunal5-bit/Wanderlust)** | Travel listing app with full CRUD, server-rendered views and MVC structure | Node.js, Express, MongoDB, EJS |
-| ✅ **[Task Manager](https://github.com/datirkunal5-bit/Task-Manager)** | Organizes and tracks daily tasks | JavaScript |
-| 🧭 **[Tourism Recommender](https://github.com/datirkunal5-bit/Hybrid-Recommendation-System-for-tourism)** | Hybrid recommendation system for tourists using big data and AI | Python, ML |
+<p><i>👇 Click a project to open or close it</i></p>
+
+<details open>
+<summary><b>🤖 AI Resume Analyzer</b> · <code>React · Node.js · Google Gemini</code></summary>
+<br/>
+
+- Takes a resume and a target job role
+- Gives a Resume Score and an ATS Score
+- Lists strengths, missing skills and suggestions
+
+[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/ai-resume-analyzer)
+
+</details>
+
+<details>
+<summary><b>✈️ Wanderlust</b> · <code>Node.js · Express · MongoDB · EJS</code></summary>
+<br/>
+
+- Browse and manage travel listings with full CRUD
+- Server-rendered views with EJS, MongoDB for storage
+- Built to practice routing, MVC and database modelling
+
+[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/Wanderlust)
+
+</details>
+
+<details>
+<summary><b>✅ Task Manager</b> · <code>JavaScript</code></summary>
+<br/>
+
+- Organizes and tracks daily tasks
+
+[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/Task-Manager)
+
+</details>
+
+<details>
+<summary><b>🧭 Tourism Recommender</b> · <code>Python · ML</code></summary>
+<br/>
+
+- Hybrid recommendation system for tourists
+- Uses big data and AI
+
+[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/Hybrid-Recommendation-System-for-tourism)
+
+</details>
 
 ---
 
@@ -65,6 +105,17 @@ I'm a **Computer Engineering student** at **Amrutvahini College of Engineering, 
 
 <img src="https://streak-stats.demolab.com?user=datirkunal5-bit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datirkunal5-bit/datirkunal5-bit/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/datirkunal5-bit/datirkunal5-bit/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+</picture>
 </div>
 
 ---
