@@ -36,52 +36,118 @@ I'm a **Computer Engineering student** at **Amrutvahini College of Engineering, 
 
 ## 🚀 Featured Projects
 
-<p><i>👇 Click a project to open or close it</i></p>
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
 
-<details open>
-<summary><b>🤖 AI Resume Analyzer</b> · <code>React · Node.js · Google Gemini</code></summary>
-<br/>
+<a href="https://ai-resume-analyzer-peach-eight.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=rect&color=2563eb&height=90&text=AI%20Resume%20Analyzer&fontSize=44&fontColor=ffffff" width="100%" alt="AI Resume Analyzer" /></a>
 
-- Takes a resume and a target job role
-- Gives a Resume Score and an ATS Score
-- Lists strengths, missing skills and suggestions
+<p><b>🤖 AI-powered resume scoring</b></p>
 
-[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/ai-resume-analyzer)
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind" height="36" alt="Tech used" />
 
-</details>
+<br/><br/>
 
-<details>
-<summary><b>✈️ Wanderlust</b> · <code>Node.js · Express · MongoDB · EJS</code></summary>
-<br/>
-
-- Browse and manage travel listings with full CRUD
-- Server-rendered views with EJS, MongoDB for storage
-- Built to practice routing, MVC and database modelling
-
-[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/Wanderlust)
-
-</details>
+<a href="https://ai-resume-analyzer-peach-eight.vercel.app/"><img src="https://img.shields.io/badge/🚀_Live_Demo-22c55e?style=for-the-badge" alt="AI Resume Analyzer live demo" /></a>
+<a href="https://github.com/datirkunal5-bit/ai-resume-analyzer"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="AI Resume Analyzer code" /></a>
 
 <details>
-<summary><b>✅ Task Manager</b> · <code>JavaScript</code></summary>
+<summary><b>✨ Features</b></summary>
 <br/>
+<div align="left">
 
-- Organizes and tracks daily tasks
+- Scores resumes against job descriptions
+- Reports ATS keyword gaps
+- ATS match gauge and radar chart
+- Personalised improvement feedback
 
-[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/Task-Manager)
-
+</div>
 </details>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://task-manager-delta-khaki.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=rect&color=0891b2&height=90&text=Task%20Manager&fontSize=44&fontColor=ffffff" width="100%" alt="Task Manager" /></a>
+
+<p><b>✅ Kanban workspace</b></p>
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,mongodb" height="36" alt="Tech used" />
+
+<br/><br/>
+
+<a href="https://task-manager-delta-khaki.vercel.app/"><img src="https://img.shields.io/badge/🚀_Live_Demo-22c55e?style=for-the-badge" alt="Task Manager live demo" /></a>
+<a href="https://github.com/datirkunal5-bit/Task-Manager"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Task Manager code" /></a>
 
 <details>
-<summary><b>🧭 Tourism Recommender</b> · <code>Python · ML</code></summary>
+<summary><b>✨ Features</b></summary>
 <br/>
+<div align="left">
 
-- Hybrid recommendation system for tourists
-- Uses big data and AI
+- Drag-and-drop board using @dnd-kit
+- JWT login with bcrypt hashing
+- Checklists and priority filters
+- Persistent dark mode
 
-[![View Code](https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github)](https://github.com/datirkunal5-bit/Hybrid-Recommendation-System-for-tourism)
-
+</div>
 </details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/datirkunal5-bit/SolveSetu"><img src="https://capsule-render.vercel.app/api?type=rect&color=7c3aed&height=90&text=SolveSetu&fontSize=44&fontColor=ffffff" width="100%" alt="SolveSetu" /></a>
+
+<p><b>🏛️ Civic innovation platform · SIH 2026</b></p>
+
+<img src="https://skillicons.dev/icons?i=js,nodejs" height="36" alt="Tech used" />
+
+<br/><br/>
+
+<a href="https://github.com/datirkunal5-bit/SolveSetu"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="SolveSetu code" /></a>
+
+<details>
+<summary><b>✨ Features</b></summary>
+<br/>
+<div align="left">
+
+- Connects society, universities and industry
+- AI capability matching
+- 10-stage solution lifecycle
+
+</div>
+</details>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/datirkunal5-bit/nexusmind-ai-assistant"><img src="https://capsule-render.vercel.app/api?type=rect&color=db2777&height=90&text=NexusMind&fontSize=44&fontColor=ffffff" width="100%" alt="NexusMind" /></a>
+
+<p><b>🧠 AI assistant with RAG</b></p>
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind" height="36" alt="Tech used" />
+
+<br/><br/>
+
+<a href="https://github.com/datirkunal5-bit/nexusmind-ai-assistant"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="NexusMind code" /></a>
+
+<details>
+<summary><b>✨ Features</b></summary>
+<br/>
+<div align="left">
+
+- Multi-document vector search
+- Document chunk inspector and token analytics
+- Switchable AI personas
+
+</div>
+</details>
+
+</td>
+</tr>
+</table>
+
+**More projects:** [✈️ Wanderlust](https://github.com/datirkunal5-bit/Wanderlust) · [🧭 Tourism Recommender](https://github.com/datirkunal5-bit/Hybrid-Recommendation-System-for-tourism)
 
 ---
 
