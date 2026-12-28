@@ -166,10 +166,31 @@ I'm a **Computer Engineering student** at **Amrutvahini College of Engineering, 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=datirkunal5-bit&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=datirkunal5-bit&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="./metrics-stats.svg" width="100%" alt="GitHub stats and top languages" />
 
 <img src="https://streak-stats.demolab.com?user=datirkunal5-bit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=datirkunal5-bit&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
+
+</div>
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="./metrics-achievements.svg" width="100%" alt="GitHub achievements" />
 
 </div>
 
